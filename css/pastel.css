@@ -67,7 +67,7 @@
   border-color: var(--chojo-pink);
 }
 
-.hub-space-header__javadoc:hover {
+.hub-space-header__link:hover {
   background: var(--chojo-pink-surface);
   color: var(--ifm-font-color-base);
 }
